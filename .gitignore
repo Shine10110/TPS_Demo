@@ -1,0 +1,11 @@
+# UE 官方忽略文件
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+*.user
+*.pyc
